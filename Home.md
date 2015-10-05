@@ -1,0 +1,1 @@
+Welcome to the main Hibernate Semantic Query wiki page.  This wiki maintains topics related to design of the SQM project.
